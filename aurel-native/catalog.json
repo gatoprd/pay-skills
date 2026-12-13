@@ -1,0 +1,4141 @@
+{
+  "source_blob": "b06d49d27095e2b577aea1a52e27f09a534f7eb4",
+  "presets": [
+    {
+      "id": 0,
+      "name": "Concert Imperial",
+      "category": "PIANO",
+      "reference": "Bösendorfer 290 / Steinway D",
+      "engine": 0,
+      "params": [
+        92,
+        24,
+        2,
+        70
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Concert Noir",
+      "category": "PIANO",
+      "reference": "Fazioli F308",
+      "engine": 0,
+      "params": [
+        66,
+        34,
+        2,
+        82
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tine Deluxe",
+      "category": "KEYS",
+      "reference": "Rhodes Mark 8",
+      "engine": 1,
+      "params": [
+        82,
+        32,
+        3,
+        68
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Monarch Brass",
+      "category": "ANALOG",
+      "reference": "Moog One",
+      "engine": 2,
+      "params": [
+        74,
+        25,
+        7,
+        48
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Monarch Sub",
+      "category": "ANALOG",
+      "reference": "Minimoog Model D",
+      "engine": 2,
+      "params": [
+        38,
+        12,
+        2,
+        24
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Crown Polysynth",
+      "category": "ANALOG",
+      "reference": "Sequential Prophet-10",
+      "engine": 3,
+      "params": [
+        68,
+        36,
+        8,
+        66
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Crown Strings",
+      "category": "ANALOG",
+      "reference": "Oberheim OB-X8",
+      "engine": 3,
+      "params": [
+        54,
+        48,
+        30,
+        85
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Blade Atmosphere",
+      "category": "ANALOG",
+      "reference": "Yamaha CS-80",
+      "engine": 4,
+      "params": [
+        64,
+        62,
+        48,
+        98
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Blade Lead",
+      "category": "ANALOG",
+      "reference": "Yamaha CS-80",
+      "engine": 4,
+      "params": [
+        82,
+        31,
+        9,
+        58
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Digital Crystal",
+      "category": "FM",
+      "reference": "Yamaha DX1",
+      "engine": 5,
+      "params": [
+        95,
+        34,
+        2,
+        68
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Digital Bell",
+      "category": "FM",
+      "reference": "Yamaha DX7",
+      "engine": 5,
+      "params": [
+        69,
+        55,
+        2,
+        91
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Glass Cathedral",
+      "category": "ORGAN",
+      "reference": "Hammond B3 / Leslie",
+      "engine": 6,
+      "params": [
+        88,
+        45,
+        2,
+        24
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Jazz Rotary",
+      "category": "ORGAN",
+      "reference": "Hammond B3",
+      "engine": 6,
+      "params": [
+        58,
+        25,
+        2,
+        20
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Tape Orchestra",
+      "category": "TEXTURE",
+      "reference": "Mellotron M4000",
+      "engine": 7,
+      "params": [
+        54,
+        63,
+        38,
+        92
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Tape Choir",
+      "category": "TEXTURE",
+      "reference": "Mellotron",
+      "engine": 7,
+      "params": [
+        43,
+        65,
+        56,
+        104
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Solar Vector",
+      "category": "DIGITAL",
+      "reference": "Sequential Prophet VS",
+      "engine": 8,
+      "params": [
+        82,
+        54,
+        10,
+        78
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Vector Dusk",
+      "category": "DIGITAL",
+      "reference": "Waldorf Quantum",
+      "engine": 8,
+      "params": [
+        52,
+        68,
+        38,
+        95
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Wave Atlas",
+      "category": "DIGITAL",
+      "reference": "PPG Wave 2.3",
+      "engine": 9,
+      "params": [
+        79,
+        34,
+        8,
+        65
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Wave Horizon",
+      "category": "DIGITAL",
+      "reference": "Waldorf Wave",
+      "engine": 9,
+      "params": [
+        55,
+        60,
+        41,
+        97
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Air Resonator",
+      "category": "ACOUSTIC",
+      "reference": "Concert marimba / vibraphone",
+      "engine": 10,
+      "params": [
+        81,
+        44,
+        2,
+        66
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Air Bow",
+      "category": "ACOUSTIC",
+      "reference": "Concert cello ensemble",
+      "engine": 11,
+      "params": [
+        44,
+        60,
+        48,
+        88
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Obsidian Pulse",
+      "category": "ANALOG",
+      "reference": "EMS Synthi 100",
+      "engine": 2,
+      "params": [
+        90,
+        28,
+        2,
+        30
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Silk Ensemble",
+      "category": "TEXTURE",
+      "reference": "Elka Synthex",
+      "engine": 4,
+      "params": [
+        54,
+        60,
+        44,
+        96
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Imperial Grand",
+      "category": "PIANO",
+      "reference": "Bösendorfer 290 Imperial",
+      "engine": 12,
+      "params": [
+        95,
+        24,
+        1,
+        65
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Concert F308",
+      "category": "PIANO",
+      "reference": "Fazioli F308",
+      "engine": 12,
+      "params": [
+        113,
+        29,
+        1,
+        66
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Model D Grand",
+      "category": "PIANO",
+      "reference": "Steinway Model D",
+      "engine": 12,
+      "params": [
+        83,
+        22,
+        1,
+        63
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Vienna Harpsi",
+      "category": "KEYS",
+      "reference": "Concert harpsichord",
+      "engine": 13,
+      "params": [
+        110,
+        15,
+        1,
+        28
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Strad Solo",
+      "category": "STRINGS",
+      "reference": "Stradivarius violin",
+      "engine": 15,
+      "params": [
+        94,
+        34,
+        34,
+        79
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Guarneri Solo",
+      "category": "STRINGS",
+      "reference": "Guarneri violin",
+      "engine": 15,
+      "params": [
+        76,
+        45,
+        40,
+        82
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Cello Nobile",
+      "category": "STRINGS",
+      "reference": "Concert cello",
+      "engine": 15,
+      "params": [
+        57,
+        38,
+        32,
+        82
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Golden Harp",
+      "category": "STRINGS",
+      "reference": "Concert harp",
+      "engine": 13,
+      "params": [
+        74,
+        45,
+        2,
+        78
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Tubular Gold",
+      "category": "PERCUSSION",
+      "reference": "Tubular bells",
+      "engine": 14,
+      "params": [
+        110,
+        57,
+        2,
+        99
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Cs80 Noir",
+      "category": "ANALOG",
+      "reference": "Yamaha CS-80",
+      "engine": 17,
+      "params": [
+        81,
+        52,
+        48,
+        95
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Poly Monarch",
+      "category": "ANALOG",
+      "reference": "Moog One",
+      "engine": 17,
+      "params": [
+        105,
+        24,
+        8,
+        46
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Digital Dx1",
+      "category": "DIGITAL",
+      "reference": "Yamaha DX1",
+      "engine": 5,
+      "params": [
+        112,
+        38,
+        1,
+        64
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Quantum Glass",
+      "category": "DIGITAL",
+      "reference": "Waldorf Quantum",
+      "engine": 8,
+      "params": [
+        94,
+        68,
+        43,
+        91
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Synthi Lab",
+      "category": "MODULAR",
+      "reference": "EMS Synthi 100",
+      "engine": 11,
+      "params": [
+        93,
+        26,
+        4,
+        43
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Wave Royal",
+      "category": "DIGITAL",
+      "reference": "PPG Wave",
+      "engine": 9,
+      "params": [
+        100,
+        56,
+        33,
+        88
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Vienna Imperial",
+      "category": "PIANO",
+      "reference": "Bösendorfer 280VC",
+      "engine": 12,
+      "params": [
+        88,
+        38,
+        1,
+        77
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Grand 308 Noir",
+      "category": "PIANO",
+      "reference": "Fazioli F308",
+      "engine": 12,
+      "params": [
+        76,
+        45,
+        1,
+        80
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Guarneri del Gesù",
+      "category": "STRINGS",
+      "reference": "Guarneri violin",
+      "engine": 15,
+      "params": [
+        108,
+        39,
+        24,
+        71
+      ]
+    },
+    {
+      "id": 56,
+      "name": "GX Polyphonic",
+      "category": "ANALOG",
+      "reference": "Yamaha GX-1",
+      "engine": 4,
+      "params": [
+        90,
+        54,
+        30,
+        87
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Memory Six",
+      "category": "ANALOG",
+      "reference": "Moog Memorymoog",
+      "engine": 3,
+      "params": [
+        104,
+        28,
+        5,
+        55
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Matrix Twelve",
+      "category": "ANALOG",
+      "reference": "Oberheim Matrix-12",
+      "engine": 3,
+      "params": [
+        67,
+        61,
+        42,
+        100
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Jupiter Crown",
+      "category": "ANALOG",
+      "reference": "Roland Jupiter-8",
+      "engine": 17,
+      "params": [
+        94,
+        34,
+        10,
+        64
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Fairlight Glass",
+      "category": "DIGITAL",
+      "reference": "Fairlight CMI",
+      "engine": 9,
+      "params": [
+        89,
+        44,
+        10,
+        81
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Synclavier Gold",
+      "category": "FM",
+      "reference": "New England Digital Synclavier",
+      "engine": 5,
+      "params": [
+        104,
+        40,
+        2,
+        76
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Quantum Aurora",
+      "category": "DIGITAL",
+      "reference": "Waldorf Quantum MK2",
+      "engine": 8,
+      "params": [
+        80,
+        74,
+        55,
+        108
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Buchla Lab",
+      "category": "MODULAR",
+      "reference": "Buchla 200e",
+      "engine": 11,
+      "params": [
+        110,
+        37,
+        5,
+        60
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Moog IIIc",
+      "category": "MODULAR",
+      "reference": "Moog System IIIc",
+      "engine": 2,
+      "params": [
+        102,
+        28,
+        4,
+        43
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Moog 55",
+      "category": "MODULAR",
+      "reference": "Moog System 55",
+      "engine": 2,
+      "params": [
+        116,
+        43,
+        6,
+        56
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Buchla 700",
+      "category": "MODULAR",
+      "reference": "Buchla 700",
+      "engine": 11,
+      "params": [
+        95,
+        71,
+        12,
+        93
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Buchla 200",
+      "category": "MODULAR",
+      "reference": "Buchla 200 modular",
+      "engine": 11,
+      "params": [
+        122,
+        44,
+        3,
+        44
+      ]
+    },
+    {
+      "id": 84,
+      "name": "ARP 2500",
+      "category": "MODULAR",
+      "reference": "ARP 2500",
+      "engine": 2,
+      "params": [
+        79,
+        63,
+        15,
+        84
+      ]
+    },
+    {
+      "id": 85,
+      "name": "EMS VCS3",
+      "category": "MODULAR",
+      "reference": "EMS VCS3",
+      "engine": 11,
+      "params": [
+        74,
+        55,
+        7,
+        67
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Yamaha GX Orchestra",
+      "category": "ANALOG",
+      "reference": "Yamaha GX-1",
+      "engine": 4,
+      "params": [
+        79,
+        80,
+        54,
+        112
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Yamaha CS80 Velvet",
+      "category": "ANALOG",
+      "reference": "Yamaha CS-80",
+      "engine": 17,
+      "params": [
+        51,
+        76,
+        45,
+        103
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Korg PS-3300",
+      "category": "ANALOG",
+      "reference": "Korg PS-3300",
+      "engine": 3,
+      "params": [
+        71,
+        70,
+        42,
+        97
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Oberheim Eight Voice",
+      "category": "ANALOG",
+      "reference": "Oberheim Eight Voice",
+      "engine": 3,
+      "params": [
+        103,
+        34,
+        11,
+        63
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Roland System 700",
+      "category": "MODULAR",
+      "reference": "Roland System 700",
+      "engine": 17,
+      "params": [
+        108,
+        46,
+        5,
+        55
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Sequential T8",
+      "category": "ANALOG",
+      "reference": "Sequential Prophet T8",
+      "engine": 3,
+      "params": [
+        68,
+        43,
+        21,
+        79
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Synclavier II",
+      "category": "DIGITAL",
+      "reference": "Synclavier II",
+      "engine": 5,
+      "params": [
+        119,
+        51,
+        4,
+        94
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Fairlight Series III",
+      "category": "DIGITAL",
+      "reference": "Fairlight CMI Series III",
+      "engine": 9,
+      "params": [
+        66,
+        79,
+        32,
+        104
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Waldorf Wave 32",
+      "category": "DIGITAL",
+      "reference": "Waldorf Wave",
+      "engine": 9,
+      "params": [
+        113,
+        60,
+        19,
+        88
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Korg OASYS",
+      "category": "DIGITAL",
+      "reference": "Korg OASYS",
+      "engine": 8,
+      "params": [
+        85,
+        87,
+        38,
+        112
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Prism Observatory",
+      "category": "SIGNATURE",
+      "reference": "Evolving spectral vector · four band-limited wave families",
+      "engine": 7,
+      "params": [
+        72,
+        86,
+        36,
+        100
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Opal Phase Garden",
+      "category": "SIGNATURE",
+      "reference": "Animated harmonic morph · stereo phase rotation",
+      "engine": 7,
+      "params": [
+        102,
+        64,
+        18,
+        89
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Silk Wire No. 7",
+      "category": "SIGNATURE",
+      "reference": "Physical waveguide · struck metal string",
+      "engine": 8,
+      "params": [
+        58,
+        81,
+        1,
+        94
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Titanium Cathedral",
+      "category": "SIGNATURE",
+      "reference": "Inharmonic modal sculpture · long resonant decay",
+      "engine": 9,
+      "params": [
+        53,
+        112,
+        4,
+        118
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Obsidian Gamelan",
+      "category": "SIGNATURE",
+      "reference": "Inharmonic bell cluster · metallic transients",
+      "engine": 9,
+      "params": [
+        98,
+        61,
+        1,
+        92
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Frozen Memory",
+      "category": "SIGNATURE",
+      "reference": "Granular cloud · synthetic source texture",
+      "engine": 10,
+      "params": [
+        48,
+        98,
+        40,
+        112
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Aether Film",
+      "category": "SIGNATURE",
+      "reference": "Overlapping stochastic grains · pitch-tracked texture",
+      "engine": 10,
+      "params": [
+        92,
+        113,
+        62,
+        118
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Ion Glass",
+      "category": "SIGNATURE",
+      "reference": "Dynamic multi-operator phase modulation",
+      "engine": 11,
+      "params": [
+        72,
+        85,
+        5,
+        81
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Neon Reactor",
+      "category": "SIGNATURE",
+      "reference": "Asymmetric FM spectra · evolving index envelope",
+      "engine": 11,
+      "params": [
+        112,
+        47,
+        2,
+        61
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Vocal Marble",
+      "category": "SIGNATURE",
+      "reference": "Moving vocal formants · spectral choir",
+      "engine": 12,
+      "params": [
+        49,
+        104,
+        51,
+        116
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Chamber of Voices",
+      "category": "SIGNATURE",
+      "reference": "Animated vowel resonances · harmonic ensemble",
+      "engine": 12,
+      "params": [
+        94,
+        83,
+        31,
+        104
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Velvet Voltage",
+      "category": "SIGNATURE",
+      "reference": "Three detuned band-limited oscillators",
+      "engine": 13,
+      "params": [
+        64,
+        71,
+        22,
+        82
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Monolith Current",
+      "category": "SIGNATURE",
+      "reference": "Wide analog ensemble · drifting stereo",
+      "engine": 13,
+      "params": [
+        108,
+        87,
+        9,
+        96
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Archive No. 19",
+      "category": "SIGNATURE",
+      "reference": "Synthetic tape ensemble · wow and flutter",
+      "engine": 14,
+      "params": [
+        48,
+        106,
+        56,
+        116
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Silver Procession",
+      "category": "SIGNATURE",
+      "reference": "Drifting tape textures · layered harmonics",
+      "engine": 14,
+      "params": [
+        100,
+        79,
+        24,
+        105
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Pipe Organ · Recorded",
+      "category": "RECORDED",
+      "reference": "VSO2 organ recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 113,
+      "name": "French Horn · Concert",
+      "category": "RECORDED",
+      "reference": "VSO2 / Tonejs instrument collection",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Yamaha C5 · Concert Master",
+      "category": "RECORDED",
+      "reference": "Salamander V3 · 16 recorded velocity layers",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Solo Trumpet · Concert",
+      "category": "RECORDED",
+      "reference": "VSO2 trumpet recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Solo Violin · Arco",
+      "category": "RECORDED",
+      "reference": "VSO2 violin recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Solo Cello · Arco",
+      "category": "RECORDED",
+      "reference": "flcellogrl / Freesound cello recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Concert Harp · Plucked",
+      "category": "RECORDED",
+      "reference": "VSO2 harp recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Concert Flute · Solo",
+      "category": "RECORDED",
+      "reference": "VSO2 flute recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Clarinet · Chamber",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments clarinet recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Contrabass · Solo",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments contrabass recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Concert Xylophone",
+      "category": "RECORDED",
+      "reference": "VSO2 xylophone recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Acoustic Guitar · Steel",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments acoustic guitar recordings",
+      "engine": 18,
+      "params": [
+        112,
+        23,
+        0,
+        68
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Cathedral in Reverse",
+      "category": "SIGNATURE",
+      "reference": "Reversed violin recordings · slow bloom",
+      "engine": 18,
+      "params": [
+        90,
+        95,
+        85,
+        110
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Black Glass Piano",
+      "category": "SIGNATURE",
+      "reference": "Grand piano recordings · octave layers",
+      "engine": 18,
+      "params": [
+        86,
+        90,
+        3,
+        111
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Abyssal Brass",
+      "category": "SIGNATURE",
+      "reference": "French horn recordings · sub-octave resonance",
+      "engine": 18,
+      "params": [
+        100,
+        110,
+        28,
+        108
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Harp of Mirrors",
+      "category": "SIGNATURE",
+      "reference": "Reversed harp recordings · spatial tails",
+      "engine": 18,
+      "params": [
+        105,
+        95,
+        32,
+        115
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Cinder Quartet",
+      "category": "SIGNATURE",
+      "reference": "Cello recordings · stereo detuning",
+      "engine": 18,
+      "params": [
+        83,
+        91,
+        36,
+        110
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Breath Architecture",
+      "category": "SIGNATURE",
+      "reference": "Flute recordings · stereo amplitude modulation",
+      "engine": 18,
+      "params": [
+        90,
+        104,
+        52,
+        110
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Silver Processional",
+      "category": "SIGNATURE",
+      "reference": "Organ recordings · octave layering",
+      "engine": 18,
+      "params": [
+        95,
+        102,
+        25,
+        100
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Glass Clockwork",
+      "category": "SIGNATURE",
+      "reference": "Xylophone recordings · rhythmic slicing",
+      "engine": 18,
+      "params": [
+        110,
+        63,
+        2,
+        81
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Coral Requiem",
+      "category": "SIGNATURE",
+      "reference": "Clarinet recordings · reversed envelopes",
+      "engine": 18,
+      "params": [
+        85,
+        101,
+        52,
+        115
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Subterranean Mass",
+      "category": "SIGNATURE",
+      "reference": "Contrabass recordings · layered low register",
+      "engine": 18,
+      "params": [
+        91,
+        110,
+        18,
+        112
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Nocturne in Fragments",
+      "category": "SIGNATURE",
+      "reference": "Acoustic guitar recordings · rhythmic fragments",
+      "engine": 18,
+      "params": [
+        100,
+        82,
+        1,
+        94
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Brass Afterimage",
+      "category": "SIGNATURE",
+      "reference": "Trumpet recordings · stereo detuning",
+      "engine": 18,
+      "params": [
+        104,
+        90,
+        25,
+        109
+      ]
+    },
+    {
+      "id": 136,
+      "name": "The Last Observatory",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Solo Violin / Concert Flute / Yamaha C5",
+      "engine": 18,
+      "params": [
+        68,
+        108,
+        75,
+        120
+      ]
+    },
+    {
+      "id": 137,
+      "name": "A Sea Without Shores",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Solo Cello / Concert Harp / Pipe Organ",
+      "engine": 18,
+      "params": [
+        54,
+        119,
+        89,
+        123
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Cathedral of Ice",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Pipe Organ / Concert Xylophone / Solo Violin",
+      "engine": 18,
+      "params": [
+        88,
+        111,
+        70,
+        115
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Ashes of Europa",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Clarinet / Solo Cello / Concert Flute",
+      "engine": 18,
+      "params": [
+        61,
+        105,
+        66,
+        119
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Orbits of Silence",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Concert Harp / Yamaha C5 / Concert Flute",
+      "engine": 18,
+      "params": [
+        94,
+        119,
+        58,
+        125
+      ]
+    },
+    {
+      "id": 141,
+      "name": "The Pale Horizon",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Solo Violin / French Horn / Clarinet",
+      "engine": 18,
+      "params": [
+        64,
+        102,
+        90,
+        116
+      ]
+    },
+    {
+      "id": 142,
+      "name": "A Room Beyond Time",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Acoustic Guitar / Pipe Organ / Solo Cello",
+      "engine": 18,
+      "params": [
+        72,
+        118,
+        48,
+        124
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Vanishing Coast",
+      "category": "CINEMATIC",
+      "reference": "Atmosphere · Concert Flute / Concert Harp / Solo Violin",
+      "engine": 18,
+      "params": [
+        84,
+        112,
+        84,
+        118
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Empire of Ash",
+      "category": "CINEMATIC",
+      "reference": "Epic · French Horn / Solo Cello / Solo Trumpet",
+      "engine": 18,
+      "params": [
+        96,
+        82,
+        27,
+        105
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Iron Meridian",
+      "category": "CINEMATIC",
+      "reference": "Epic · Solo Trumpet / French Horn / Pipe Organ",
+      "engine": 18,
+      "params": [
+        105,
+        89,
+        12,
+        104
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Crown of the Abyss",
+      "category": "CINEMATIC",
+      "reference": "Epic · Contrabass / Pipe Organ / Solo Cello",
+      "engine": 18,
+      "params": [
+        49,
+        112,
+        46,
+        124
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Obsidian Armada",
+      "category": "CINEMATIC",
+      "reference": "Epic · French Horn / Contrabass / Solo Trumpet",
+      "engine": 18,
+      "params": [
+        93,
+        85,
+        11,
+        101
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Black Sun Procession",
+      "category": "CINEMATIC",
+      "reference": "Epic · Pipe Organ / French Horn / Concert Xylophone",
+      "engine": 18,
+      "params": [
+        76,
+        104,
+        42,
+        120
+      ]
+    },
+    {
+      "id": 149,
+      "name": "The Final Monolith",
+      "category": "CINEMATIC",
+      "reference": "Epic · Solo Cello / Solo Trumpet / Contrabass",
+      "engine": 18,
+      "params": [
+        63,
+        103,
+        34,
+        120
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Red Citadel",
+      "category": "CINEMATIC",
+      "reference": "Epic · Solo Trumpet / Solo Violin / French Horn",
+      "engine": 18,
+      "params": [
+        112,
+        78,
+        6,
+        92
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Dawn of Titans",
+      "category": "CINEMATIC",
+      "reference": "Epic · French Horn / Solo Violin / Yamaha C5",
+      "engine": 18,
+      "params": [
+        93,
+        100,
+        34,
+        111
+      ]
+    },
+    {
+      "id": 152,
+      "name": "Porcelain Letters",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Yamaha C5 / Concert Harp / Solo Violin",
+      "engine": 18,
+      "params": [
+        105,
+        88,
+        3,
+        111
+      ]
+    },
+    {
+      "id": 153,
+      "name": "Winter at Versailles",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Yamaha C5 / Solo Cello / Concert Flute",
+      "engine": 18,
+      "params": [
+        89,
+        98,
+        4,
+        119
+      ]
+    },
+    {
+      "id": 154,
+      "name": "A Thousand Small Deaths",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Solo Cello / Yamaha C5 / Clarinet",
+      "engine": 18,
+      "params": [
+        60,
+        103,
+        52,
+        124
+      ]
+    },
+    {
+      "id": 155,
+      "name": "The Glass Conservatory",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Concert Harp / Concert Xylophone / Yamaha C5",
+      "engine": 18,
+      "params": [
+        118,
+        98,
+        2,
+        114
+      ]
+    },
+    {
+      "id": 156,
+      "name": "Elegy for a Machine",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Yamaha C5 / Pipe Organ / Acoustic Guitar",
+      "engine": 18,
+      "params": [
+        82,
+        101,
+        6,
+        122
+      ]
+    },
+    {
+      "id": 157,
+      "name": "Cremona After Midnight",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Solo Violin / Solo Cello / Concert Harp",
+      "engine": 18,
+      "params": [
+        80,
+        101,
+        37,
+        110
+      ]
+    },
+    {
+      "id": 158,
+      "name": "The Empty Ballroom",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Yamaha C5 / Acoustic Guitar / Concert Flute",
+      "engine": 18,
+      "params": [
+        95,
+        112,
+        18,
+        119
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Museum of Rain",
+      "category": "CINEMATIC",
+      "reference": "Neoclassical · Concert Harp / Yamaha C5 / Clarinet",
+      "engine": 18,
+      "params": [
+        74,
+        117,
+        6,
+        123
+      ]
+    },
+    {
+      "id": 160,
+      "name": "The Shape of Dread",
+      "category": "CINEMATIC",
+      "reference": "Horror · Contrabass / Solo Violin / Pipe Organ",
+      "engine": 18,
+      "params": [
+        54,
+        113,
+        60,
+        124
+      ]
+    },
+    {
+      "id": 161,
+      "name": "Teeth of the Cathedral",
+      "category": "CINEMATIC",
+      "reference": "Horror · Pipe Organ / Solo Cello / Solo Trumpet",
+      "engine": 18,
+      "params": [
+        83,
+        104,
+        28,
+        119
+      ]
+    },
+    {
+      "id": 162,
+      "name": "Body Without a Name",
+      "category": "CINEMATIC",
+      "reference": "Horror · Clarinet / Concert Flute / Contrabass",
+      "engine": 18,
+      "params": [
+        66,
+        120,
+        67,
+        125
+      ]
+    },
+    {
+      "id": 163,
+      "name": "Room 000",
+      "category": "CINEMATIC",
+      "reference": "Horror · Concert Xylophone / Concert Harp / Solo Cello",
+      "engine": 18,
+      "params": [
+        110,
+        88,
+        5,
+        106
+      ]
+    },
+    {
+      "id": 164,
+      "name": "No Human Signal",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Concert Flute / Concert Xylophone / Acoustic Guitar",
+      "engine": 18,
+      "params": [
+        100,
+        84,
+        9,
+        112
+      ]
+    },
+    {
+      "id": 165,
+      "name": "Anatomy of Glass",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Concert Xylophone / Yamaha C5 / Concert Harp",
+      "engine": 18,
+      "params": [
+        120,
+        95,
+        11,
+        108
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Ceremony of Static",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Acoustic Guitar / Solo Trumpet / Clarinet",
+      "engine": 18,
+      "params": [
+        86,
+        91,
+        5,
+        114
+      ]
+    },
+    {
+      "id": 167,
+      "name": "The Unfinished Universe",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Concert Harp / Solo Violin / Pipe Organ",
+      "engine": 18,
+      "params": [
+        75,
+        122,
+        78,
+        127
+      ]
+    },
+    {
+      "id": 168,
+      "name": "Bassoon · Chamber",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Harmonium · Reed Organ",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Trombone · Concert Brass",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 171,
+      "name": "Tuba · Contrabass Brass",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 172,
+      "name": "Classical Guitar · Nylon",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 173,
+      "name": "Saxophone · Chamber",
+      "category": "RECORDED",
+      "reference": "Tonejs-instruments · recorded source",
+      "engine": 18,
+      "params": [
+        120,
+        20,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Steinway · Splendid Grand",
+      "category": "RECORDED",
+      "reference": "Steinway recordings · 4 velocity groups",
+      "engine": 19,
+      "params": [
+        120,
+        24,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 175,
+      "name": "Yamaha CP80 · Electric Grand",
+      "category": "RECORDED",
+      "reference": "Greg Sullivan sampled CP80",
+      "engine": 19,
+      "params": [
+        120,
+        24,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 176,
+      "name": "Wurlitzer EP200 · Reed Piano",
+      "category": "RECORDED",
+      "reference": "Greg Sullivan sampled Wurlitzer",
+      "engine": 19,
+      "params": [
+        120,
+        24,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 177,
+      "name": "Hohner Pianet T · Electric Keys",
+      "category": "RECORDED",
+      "reference": "Greg Sullivan sampled Pianet T",
+      "engine": 19,
+      "params": [
+        120,
+        24,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 178,
+      "name": "An Ocean Above the Ceiling",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Harmonium / Concert Flute / Concert Harp / Solo Violin",
+      "engine": 18,
+      "params": [
+        68,
+        105,
+        65,
+        117
+      ]
+    },
+    {
+      "id": 179,
+      "name": "The Architecture of Sleep",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Bassoon / Harmonium / Solo Cello / Yamaha C5",
+      "engine": 18,
+      "params": [
+        77,
+        111,
+        73,
+        119
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Light Through Unfinished Stone",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Classical Guitar / Concert Harp / Pipe Organ / Concert Flute",
+      "engine": 18,
+      "params": [
+        86,
+        117,
+        81,
+        121
+      ]
+    },
+    {
+      "id": 181,
+      "name": "Everything Becomes Distance",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Saxophone / Solo Cello / Harmonium / Clarinet",
+      "engine": 18,
+      "params": [
+        95,
+        123,
+        89,
+        123
+      ]
+    },
+    {
+      "id": 182,
+      "name": "A Garden of Silent Radios",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Harmonium / Classical Guitar / Concert Flute / Concert Xylophone",
+      "engine": 18,
+      "params": [
+        104,
+        105,
+        97,
+        125
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Blue Hour, No Address",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Yamaha C5 / Classical Guitar / Saxophone / Solo Violin",
+      "engine": 18,
+      "params": [
+        68,
+        111,
+        65,
+        117
+      ]
+    },
+    {
+      "id": 184,
+      "name": "The Shape of Stillness",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Concert Harp / Harmonium / Bassoon / Solo Cello",
+      "engine": 18,
+      "params": [
+        77,
+        117,
+        73,
+        119
+      ]
+    },
+    {
+      "id": 185,
+      "name": "In the Absence of Gravity",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Concert Flute / Solo Violin / Classical Guitar / Pipe Organ",
+      "engine": 18,
+      "params": [
+        86,
+        123,
+        81,
+        121
+      ]
+    },
+    {
+      "id": 186,
+      "name": "Beneath the Pale Water",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Bassoon / Contrabass / Harmonium / Concert Harp",
+      "engine": 18,
+      "params": [
+        95,
+        105,
+        89,
+        123
+      ]
+    },
+    {
+      "id": 187,
+      "name": "The End of a Long Winter",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Solo Cello / Yamaha C5 / Harmonium / Saxophone",
+      "engine": 18,
+      "params": [
+        104,
+        111,
+        97,
+        125
+      ]
+    },
+    {
+      "id": 188,
+      "name": "An Unrecorded Memory",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Classical Guitar / Clarinet / Concert Flute / Yamaha C5",
+      "engine": 18,
+      "params": [
+        68,
+        117,
+        65,
+        117
+      ]
+    },
+    {
+      "id": 189,
+      "name": "Nothing Ends Here",
+      "category": "CINEMATIC",
+      "reference": "Ambient · Harmonium / Pipe Organ / Solo Violin / Concert Harp",
+      "engine": 18,
+      "params": [
+        77,
+        123,
+        73,
+        119
+      ]
+    },
+    {
+      "id": 190,
+      "name": "Magnetic Wound",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Trombone / Concert Xylophone / Saxophone / Classical Guitar",
+      "engine": 18,
+      "params": [
+        104,
+        105,
+        38,
+        121
+      ]
+    },
+    {
+      "id": 191,
+      "name": "The Museum of Breathing Walls",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Bassoon / Harmonium / Clarinet / Tuba",
+      "engine": 18,
+      "params": [
+        111,
+        111,
+        47,
+        123
+      ]
+    },
+    {
+      "id": 192,
+      "name": "A Machine Dreaming in Latin",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Harmonium / Trombone / Yamaha C5 / Concert Xylophone",
+      "engine": 18,
+      "params": [
+        118,
+        117,
+        56,
+        125
+      ]
+    },
+    {
+      "id": 193,
+      "name": "Glass Animal",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Concert Xylophone / Classical Guitar / Concert Flute / Saxophone",
+      "engine": 18,
+      "params": [
+        90,
+        123,
+        20,
+        117
+      ]
+    },
+    {
+      "id": 194,
+      "name": "The Black Archive",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Tuba / Contrabass / Trombone / Solo Violin",
+      "engine": 18,
+      "params": [
+        97,
+        105,
+        29,
+        119
+      ]
+    },
+    {
+      "id": 195,
+      "name": "Cinema of the Unconscious",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Saxophone / Bassoon / Concert Harp / Pipe Organ",
+      "engine": 18,
+      "params": [
+        104,
+        111,
+        38,
+        121
+      ]
+    },
+    {
+      "id": 196,
+      "name": "Redacted Universe",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Clarinet / Classical Guitar / Trombone / Concert Flute",
+      "engine": 18,
+      "params": [
+        111,
+        117,
+        47,
+        123
+      ]
+    },
+    {
+      "id": 197,
+      "name": "Ritual for an Empty City",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Harmonium / Tuba / Concert Xylophone / Solo Cello",
+      "engine": 18,
+      "params": [
+        118,
+        123,
+        56,
+        125
+      ]
+    },
+    {
+      "id": 198,
+      "name": "Flesh of the Signal",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Saxophone / Bassoon / Classical Guitar / Concert Xylophone",
+      "engine": 18,
+      "params": [
+        90,
+        105,
+        20,
+        117
+      ]
+    },
+    {
+      "id": 199,
+      "name": "After the Last Transmission",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Trombone / Solo Violin / Harmonium / Yamaha C5",
+      "engine": 18,
+      "params": [
+        97,
+        111,
+        29,
+        119
+      ]
+    },
+    {
+      "id": 200,
+      "name": "A Language Without Words",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Saxophone / Concert Flute / Bassoon / Clarinet",
+      "engine": 18,
+      "params": [
+        104,
+        117,
+        38,
+        121
+      ]
+    },
+    {
+      "id": 201,
+      "name": "Event Horizon · Final Movement",
+      "category": "CINEMATIC",
+      "reference": "Experimental · Tuba / Trombone / Harmonium / Solo Cello",
+      "engine": 18,
+      "params": [
+        111,
+        123,
+        47,
+        123
+      ]
+    },
+    {
+      "id": 202,
+      "name": "Acid Mercury",
+      "category": "ELECTRONIC",
+      "reference": "Acid / resonant · Liquid saw · sharp resonance · velocity accent",
+      "engine": 20,
+      "params": [
+        112,
+        29,
+        1,
+        29
+      ]
+    },
+    {
+      "id": 203,
+      "name": "Acid Obsidian",
+      "category": "ELECTRONIC",
+      "reference": "Acid / resonant · Dark square bass · long resonant contour",
+      "engine": 20,
+      "params": [
+        68,
+        34,
+        2,
+        44
+      ]
+    },
+    {
+      "id": 205,
+      "name": "Subterranean 303",
+      "category": "ELECTRONIC",
+      "reference": "Acid / resonant · Sub-octave weight · rounded filter",
+      "engine": 20,
+      "params": [
+        44,
+        14,
+        1,
+        39
+      ]
+    },
+    {
+      "id": 206,
+      "name": "Liquid Circuit",
+      "category": "ELECTRONIC",
+      "reference": "Acid / resonant · Animated cutoff · wide stereo echoes",
+      "engine": 20,
+      "params": [
+        90,
+        90,
+        5,
+        72
+      ]
+    },
+    {
+      "id": 207,
+      "name": "Corrosive Current",
+      "category": "ELECTRONIC",
+      "reference": "Acid / resonant · Saturated resonance · aggressive decay",
+      "engine": 20,
+      "params": [
+        105,
+        46,
+        2,
+        47
+      ]
+    },
+    {
+      "id": 208,
+      "name": "Iridium Keys",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Four-operator electric keys · metallic attack",
+      "engine": 21,
+      "params": [
+        91,
+        54,
+        1,
+        67
+      ]
+    },
+    {
+      "id": 209,
+      "name": "DX Nebula",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Inharmonic parallel modulators · long decay",
+      "engine": 21,
+      "params": [
+        78,
+        94,
+        18,
+        108
+      ]
+    },
+    {
+      "id": 210,
+      "name": "Diamond Operators",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Crystal bell · evolving FM index",
+      "engine": 21,
+      "params": [
+        111,
+        77,
+        2,
+        92
+      ]
+    },
+    {
+      "id": 211,
+      "name": "Sub Algorithm",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Low harmonic FM bass · fast envelope",
+      "engine": 21,
+      "params": [
+        53,
+        22,
+        0,
+        33
+      ]
+    },
+    {
+      "id": 212,
+      "name": "Chroma Mallet",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Transient-rich tuned percussion",
+      "engine": 21,
+      "params": [
+        119,
+        51,
+        0,
+        54
+      ]
+    },
+    {
+      "id": 213,
+      "name": "Fractal Carrier",
+      "category": "ELECTRONIC",
+      "reference": "FM / phase · Nested phase modulation · slow spectral shift",
+      "engine": 21,
+      "params": [
+        97,
+        96,
+        39,
+        116
+      ]
+    },
+    {
+      "id": 214,
+      "name": "Neon Vector",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Continuous four-spectrum morph",
+      "engine": 22,
+      "params": [
+        94,
+        79,
+        15,
+        84
+      ]
+    },
+    {
+      "id": 215,
+      "name": "Opaline Spectrum",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Slowly evolving stereo spectral pad",
+      "engine": 22,
+      "params": [
+        60,
+        117,
+        69,
+        123
+      ]
+    },
+    {
+      "id": 216,
+      "name": "Electric Iris",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Bright moving harmonics · fast attack",
+      "engine": 22,
+      "params": [
+        115,
+        53,
+        4,
+        54
+      ]
+    },
+    {
+      "id": 217,
+      "name": "Violet Phosphor",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Odd harmonic waves · dark modulation",
+      "engine": 22,
+      "params": [
+        73,
+        91,
+        43,
+        105
+      ]
+    },
+    {
+      "id": 218,
+      "name": "Quantum Tide",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Three-layer spectra · slow oscillation",
+      "engine": 22,
+      "params": [
+        82,
+        110,
+        55,
+        119
+      ]
+    },
+    {
+      "id": 219,
+      "name": "Pixel Aurora",
+      "category": "ELECTRONIC",
+      "reference": "Wavetable · Digital edge · asymmetric spectrum",
+      "engine": 22,
+      "params": [
+        120,
+        72,
+        9,
+        83
+      ]
+    },
+    {
+      "id": 220,
+      "name": "Phase Cathedral",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Dynamic asymmetric phase warp",
+      "engine": 23,
+      "params": [
+        92,
+        93,
+        26,
+        105
+      ]
+    },
+    {
+      "id": 221,
+      "name": "Laser Geometry",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Fast phase envelope · sharp lead",
+      "engine": 23,
+      "params": [
+        117,
+        44,
+        0,
+        45
+      ]
+    },
+    {
+      "id": 222,
+      "name": "Broken Prism",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Dual warped waveforms · dissonant colour",
+      "engine": 23,
+      "params": [
+        102,
+        84,
+        16,
+        92
+      ]
+    },
+    {
+      "id": 223,
+      "name": "Oblique Motion",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Soft nonlinear phase modulation",
+      "engine": 23,
+      "params": [
+        64,
+        100,
+        49,
+        116
+      ]
+    },
+    {
+      "id": 224,
+      "name": "Digital Silk",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Smooth folded harmonics · expressive keys",
+      "engine": 23,
+      "params": [
+        79,
+        65,
+        6,
+        78
+      ]
+    },
+    {
+      "id": 225,
+      "name": "Frequency Architecture",
+      "category": "ELECTRONIC",
+      "reference": "Phase distortion · Progressive folding and stereo drift",
+      "engine": 23,
+      "params": [
+        109,
+        91,
+        34,
+        115
+      ]
+    },
+    {
+      "id": 226,
+      "name": "Velvet Unison",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Five detuned voices · silky stereo",
+      "engine": 24,
+      "params": [
+        72,
+        86,
+        24,
+        106
+      ]
+    },
+    {
+      "id": 227,
+      "name": "Imperial Voltage",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Wide supersaw · orchestral attack",
+      "engine": 24,
+      "params": [
+        103,
+        101,
+        12,
+        105
+      ]
+    },
+    {
+      "id": 228,
+      "name": "Black Analog Brass",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Dense saw and triangle · punch",
+      "engine": 24,
+      "params": [
+        94,
+        48,
+        3,
+        62
+      ]
+    },
+    {
+      "id": 229,
+      "name": "Luminous Poly",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Soft ensemble · deep slow motion",
+      "engine": 24,
+      "params": [
+        63,
+        112,
+        68,
+        124
+      ]
+    },
+    {
+      "id": 230,
+      "name": "Night Drive",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Octave-sub layered retro lead",
+      "engine": 24,
+      "params": [
+        115,
+        54,
+        2,
+        55
+      ]
+    },
+    {
+      "id": 231,
+      "name": "Infinite Neon",
+      "category": "ELECTRONIC",
+      "reference": "Analog ensemble · Expansive detuning · bright cinematic pad",
+      "engine": 24,
+      "params": [
+        88,
+        121,
+        52,
+        126
+      ]
+    },
+    {
+      "id": 232,
+      "name": "Ring of Saturn",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Cross-modulated metallic stereo",
+      "engine": 25,
+      "params": [
+        90,
+        96,
+        34,
+        110
+      ]
+    },
+    {
+      "id": 233,
+      "name": "Titanium Voice",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Inharmonic sidebands · evolving resonance",
+      "engine": 25,
+      "params": [
+        112,
+        72,
+        4,
+        80
+      ]
+    },
+    {
+      "id": 234,
+      "name": "Alien Cathedral",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Slow ring-modulated drones",
+      "engine": 25,
+      "params": [
+        58,
+        119,
+        80,
+        126
+      ]
+    },
+    {
+      "id": 235,
+      "name": "Oscillator Ritual",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Tuned pulse and metallic beating",
+      "engine": 25,
+      "params": [
+        103,
+        55,
+        3,
+        70
+      ]
+    },
+    {
+      "id": 236,
+      "name": "Liquid Metal",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Complex sidebands · fluid motion",
+      "engine": 25,
+      "params": [
+        81,
+        91,
+        31,
+        104
+      ]
+    },
+    {
+      "id": 237,
+      "name": "Spectral Collider",
+      "category": "ELECTRONIC",
+      "reference": "Ring modulation · Wide ratio modulation · sharp attack",
+      "engine": 25,
+      "params": [
+        122,
+        82,
+        1,
+        91
+      ]
+    },
+    {
+      "id": 238,
+      "name": "Broken Broadcast",
+      "category": "ELECTRONIC",
+      "reference": "Glitch / digital · Clocked sample-and-hold · digital texture",
+      "engine": 26,
+      "params": [
+        90,
+        72,
+        8,
+        90
+      ]
+    },
+    {
+      "id": 239,
+      "name": "Circuit Debris",
+      "category": "ELECTRONIC",
+      "reference": "Glitch / digital · Rhythmic gated fragments · stepped tone",
+      "engine": 26,
+      "params": [
+        110,
+        55,
+        1,
+        47
+      ]
+    },
+    {
+      "id": 240,
+      "name": "Memory Corruption",
+      "category": "ELECTRONIC",
+      "reference": "Glitch / digital · Variable-rate decimation · unstable pattern",
+      "engine": 26,
+      "params": [
+        75,
+        95,
+        20,
+        115
+      ]
+    },
+    {
+      "id": 241,
+      "name": "Static Bloom",
+      "category": "ELECTRONIC",
+      "reference": "Glitch / digital · Granular-style chopped oscillator · slow bloom",
+      "engine": 26,
+      "params": [
+        55,
+        112,
+        69,
+        123
+      ]
+    },
+    {
+      "id": 243,
+      "name": "Terminal Signal",
+      "category": "ELECTRONIC",
+      "reference": "Glitch / digital · Hard clocked signal · fast rhythmic stutter",
+      "engine": 26,
+      "params": [
+        124,
+        48,
+        0,
+        43
+      ]
+    },
+    {
+      "id": 244,
+      "name": "Spectral Atlas",
+      "category": "ELECTRONIC",
+      "reference": "Additive / modular · Animated bank of harmonic partials",
+      "engine": 27,
+      "params": [
+        92,
+        105,
+        52,
+        123
+      ]
+    },
+    {
+      "id": 245,
+      "name": "Harmonic Organism",
+      "category": "ELECTRONIC",
+      "reference": "Additive / modular · Independent spectral envelopes",
+      "engine": 27,
+      "params": [
+        72,
+        113,
+        62,
+        127
+      ]
+    },
+    {
+      "id": 246,
+      "name": "Euclidean Light",
+      "category": "ELECTRONIC",
+      "reference": "Additive / modular · Stepped partial animation · tuned pulses",
+      "engine": 27,
+      "params": [
+        115,
+        68,
+        5,
+        84
+      ]
+    },
+    {
+      "id": 247,
+      "name": "Modular Nocturne",
+      "category": "ELECTRONIC",
+      "reference": "Additive / modular · Deep resonant partials · slow modulation",
+      "engine": 27,
+      "params": [
+        51,
+        122,
+        79,
+        126
+      ]
+    },
+    {
+      "id": 248,
+      "name": "Fractal Choir",
+      "category": "ELECTRONIC",
+      "reference": "Additive / modular · Moving formants · synthetic voices",
+      "engine": 27,
+      "params": [
+        83,
+        108,
+        45,
+        122
+      ]
+    },
+    {
+      "id": 250,
+      "name": "The Endless Signal",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Slow spectral swarm · shifting harmonic centres",
+      "engine": 30,
+      "params": [
+        72,
+        112,
+        86,
+        124
+      ]
+    },
+    {
+      "id": 251,
+      "name": "An Empire of Silence",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Deep octave field · independent partial motion",
+      "engine": 30,
+      "params": [
+        48,
+        119,
+        95,
+        126
+      ]
+    },
+    {
+      "id": 252,
+      "name": "Antenna to the Unknown",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Inharmonic air · distant stereo satellites",
+      "engine": 30,
+      "params": [
+        91,
+        104,
+        70,
+        119
+      ]
+    },
+    {
+      "id": 253,
+      "name": "The Last Transmission",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Dark evolving chordal spectrum",
+      "engine": 30,
+      "params": [
+        65,
+        123,
+        80,
+        127
+      ]
+    },
+    {
+      "id": 254,
+      "name": "Midnight Superstructure",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Glacial harmonic cloud · sub foundation",
+      "engine": 30,
+      "params": [
+        55,
+        110,
+        93,
+        123
+      ]
+    },
+    {
+      "id": 255,
+      "name": "Solar Afterimage",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral drone · Brilliant additive shimmer · orbital motion",
+      "engine": 30,
+      "params": [
+        111,
+        118,
+        64,
+        122
+      ]
+    },
+    {
+      "id": 256,
+      "name": "Monolith Impact",
+      "category": "ELECTRO CINEMA",
+      "reference": "Trailer impact · Low resonant body · descending pitch and metallic tail",
+      "engine": 31,
+      "params": [
+        82,
+        86,
+        0,
+        103
+      ]
+    },
+    {
+      "id": 257,
+      "name": "Black Orbit",
+      "category": "ELECTRO CINEMA",
+      "reference": "Trailer impact · Sub pressure · inharmonic strikes",
+      "engine": 31,
+      "params": [
+        47,
+        105,
+        1,
+        118
+      ]
+    },
+    {
+      "id": 258,
+      "name": "Titanium Collapse",
+      "category": "ELECTRO CINEMA",
+      "reference": "Trailer impact · Dense metallic modal percussion",
+      "engine": 31,
+      "params": [
+        117,
+        91,
+        0,
+        105
+      ]
+    },
+    {
+      "id": 259,
+      "name": "Cataclysm Engine",
+      "category": "ELECTRO CINEMA",
+      "reference": "Trailer impact · Fast pitch fall · industrial resonance",
+      "engine": 31,
+      "params": [
+        92,
+        77,
+        2,
+        91
+      ]
+    },
+    {
+      "id": 260,
+      "name": "Abyssal Detonation",
+      "category": "ELECTRO CINEMA",
+      "reference": "Trailer impact · Long bass impact · dark diffusion",
+      "engine": 31,
+      "params": [
+        61,
+        119,
+        1,
+        124
+      ]
+    },
+    {
+      "id": 262,
+      "name": "Null Reactor",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Nested FM · evolving inharmonic sidebands",
+      "engine": 32,
+      "params": [
+        84,
+        108,
+        58,
+        120
+      ]
+    },
+    {
+      "id": 263,
+      "name": "Gravity Well",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Sub and asymmetric FM beating",
+      "engine": 32,
+      "params": [
+        47,
+        97,
+        37,
+        115
+      ]
+    },
+    {
+      "id": 264,
+      "name": "Neural Static",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Feedback phase network · unstable colour",
+      "engine": 32,
+      "params": [
+        108,
+        81,
+        14,
+        100
+      ]
+    },
+    {
+      "id": 265,
+      "name": "The Unseen Frequency",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Slowly changing operator ratios",
+      "engine": 32,
+      "params": [
+        72,
+        121,
+        82,
+        126
+      ]
+    },
+    {
+      "id": 266,
+      "name": "Synthetic Ritual",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Dissonant metallic FM · wide countervoices",
+      "engine": 32,
+      "params": [
+        95,
+        105,
+        26,
+        118
+      ]
+    },
+    {
+      "id": 267,
+      "name": "Red Shift Protocol",
+      "category": "ELECTRO CINEMA",
+      "reference": "Electronic tension · Evolving FM bass lead · moving resonance",
+      "engine": 32,
+      "params": [
+        115,
+        72,
+        6,
+        81
+      ]
+    },
+    {
+      "id": 268,
+      "name": "A Sky Made of Neon",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Six detuned oscillators · spectral crossfade",
+      "engine": 33,
+      "params": [
+        103,
+        110,
+        57,
+        120
+      ]
+    },
+    {
+      "id": 269,
+      "name": "Memory of a Dead Star",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Dark vector pad · slow octave expansion",
+      "engine": 33,
+      "params": [
+        59,
+        124,
+        88,
+        127
+      ]
+    },
+    {
+      "id": 270,
+      "name": "Velvet Event Horizon",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Soft stereo swells · independent wave families",
+      "engine": 33,
+      "params": [
+        78,
+        117,
+        76,
+        122
+      ]
+    },
+    {
+      "id": 271,
+      "name": "Prismatic Abyss",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Shifting chordal upper voices · deep foundation",
+      "engine": 33,
+      "params": [
+        113,
+        102,
+        42,
+        110
+      ]
+    },
+    {
+      "id": 272,
+      "name": "The Empty Neon City",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Retro-futurist detuned ensemble",
+      "engine": 33,
+      "params": [
+        94,
+        93,
+        30,
+        103
+      ]
+    },
+    {
+      "id": 273,
+      "name": "Beyond the Atmosphere",
+      "category": "ELECTRO CINEMA",
+      "reference": "Vector atmosphere · Airy band-limited harmonic stacks",
+      "engine": 33,
+      "params": [
+        119,
+        122,
+        69,
+        126
+      ]
+    },
+    {
+      "id": 274,
+      "name": "Machine Heartbeat",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Euclidean-style accents · filtered bass pulse",
+      "engine": 34,
+      "params": [
+        90,
+        77,
+        1,
+        81
+      ]
+    },
+    {
+      "id": 275,
+      "name": "Countdown to Nothing",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Syncopated stepped oscillator · tension sequence",
+      "engine": 34,
+      "params": [
+        115,
+        89,
+        0,
+        93
+      ]
+    },
+    {
+      "id": 276,
+      "name": "Dark Matter Sequence",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Sub octave and changing rhythmic registers",
+      "engine": 34,
+      "params": [
+        54,
+        102,
+        8,
+        105
+      ]
+    },
+    {
+      "id": 277,
+      "name": "Chrome Pursuit",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Fast articulated stereo pulses",
+      "engine": 34,
+      "params": [
+        120,
+        68,
+        0,
+        65
+      ]
+    },
+    {
+      "id": 278,
+      "name": "Signal From Below",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Low irregular tremolo · cinematic ostinato",
+      "engine": 34,
+      "params": [
+        66,
+        114,
+        10,
+        117
+      ]
+    },
+    {
+      "id": 279,
+      "name": "Ritual of Circuits",
+      "category": "ELECTRO CINEMA",
+      "reference": "Cinematic pulse · Interlocking modulation patterns",
+      "engine": 34,
+      "params": [
+        100,
+        99,
+        4,
+        103
+      ]
+    },
+    {
+      "id": 280,
+      "name": "Frozen Circuitry",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Procedural granular grains · evolving pitch clouds",
+      "engine": 35,
+      "params": [
+        72,
+        118,
+        65,
+        126
+      ]
+    },
+    {
+      "id": 281,
+      "name": "A Room Inside the Machine",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Fragmented digital grains · spectral diffusion",
+      "engine": 35,
+      "params": [
+        105,
+        112,
+        39,
+        119
+      ]
+    },
+    {
+      "id": 282,
+      "name": "Ghost in the Oscillator",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Reverse grains · distant stereo echoes",
+      "engine": 35,
+      "params": [
+        58,
+        123,
+        85,
+        127
+      ]
+    },
+    {
+      "id": 283,
+      "name": "Broken Time Architecture",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Short asynchronous grain streams",
+      "engine": 35,
+      "params": [
+        117,
+        95,
+        9,
+        108
+      ]
+    },
+    {
+      "id": 284,
+      "name": "The Sound of Extinction",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Low granular pressure · dark shifting colour",
+      "engine": 35,
+      "params": [
+        45,
+        119,
+        73,
+        125
+      ]
+    },
+    {
+      "id": 285,
+      "name": "The Universe Unfolds",
+      "category": "ELECTRO CINEMA",
+      "reference": "Experimental texture · Wide spectral grains · octave shimmer",
+      "engine": 35,
+      "params": [
+        112,
+        125,
+        80,
+        127
+      ]
+    },
+    {
+      "id": 286,
+      "name": "The Weight of Nothing",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Evolving formants",
+      "engine": 40,
+      "params": [
+        72,
+        115,
+        82,
+        123
+      ]
+    },
+    {
+      "id": 287,
+      "name": "Cathedral of Machines",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Inharmonic metal",
+      "engine": 40,
+      "params": [
+        89,
+        103,
+        59,
+        113
+      ]
+    },
+    {
+      "id": 288,
+      "name": "Aether Monolith",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Glass spectrum",
+      "engine": 40,
+      "params": [
+        98,
+        120,
+        92,
+        125
+      ]
+    },
+    {
+      "id": 289,
+      "name": "Earth Without a Sun",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Subharmonic field",
+      "engine": 40,
+      "params": [
+        50,
+        111,
+        94,
+        127
+      ]
+    },
+    {
+      "id": 290,
+      "name": "Light From a Dead Galaxy",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Upper spectral halo",
+      "engine": 40,
+      "params": [
+        62,
+        100,
+        67,
+        116
+      ]
+    },
+    {
+      "id": 291,
+      "name": "The Silent Choir",
+      "category": "ELECTRO CINEMA",
+      "reference": "Spectral architecture · Vocal resonances",
+      "engine": 40,
+      "params": [
+        104,
+        121,
+        48,
+        110
+      ]
+    },
+    {
+      "id": 292,
+      "name": "Obsidian Bow",
+      "category": "ELECTRO CINEMA",
+      "reference": "Resonant waveguides · Soft sustained wire",
+      "engine": 41,
+      "params": [
+        82,
+        112,
+        54,
+        121
+      ]
+    },
+    {
+      "id": 293,
+      "name": "The Iron Violin",
+      "category": "ELECTRO CINEMA",
+      "reference": "Resonant waveguides · Metallic feedback",
+      "engine": 41,
+      "params": [
+        99,
+        100,
+        31,
+        111
+      ]
+    },
+    {
+      "id": 298,
+      "name": "Hyperion Fold",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Dual folded stages",
+      "engine": 42,
+      "params": [
+        102,
+        93,
+        15,
+        100
+      ]
+    },
+    {
+      "id": 299,
+      "name": "Electric Horizon",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Warm nonlinear lead",
+      "engine": 42,
+      "params": [
+        119,
+        81,
+        0,
+        90
+      ]
+    },
+    {
+      "id": 300,
+      "name": "Dissonant Sun",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Fifth-ratio folding",
+      "engine": 42,
+      "params": [
+        127,
+        98,
+        25,
+        102
+      ]
+    },
+    {
+      "id": 301,
+      "name": "Velvet Plasma",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Slow soft folding",
+      "engine": 42,
+      "params": [
+        80,
+        89,
+        27,
+        104
+      ]
+    },
+    {
+      "id": 302,
+      "name": "Black Diamond",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Dense folded bass",
+      "engine": 42,
+      "params": [
+        92,
+        78,
+        0,
+        93
+      ]
+    },
+    {
+      "id": 303,
+      "name": "Fractal Light",
+      "category": "ELECTRO CINEMA",
+      "reference": "Nonlinear wavefold · Stereo spectral motion",
+      "engine": 42,
+      "params": [
+        127,
+        99,
+        0,
+        87
+      ]
+    },
+    {
+      "id": 304,
+      "name": "Event Horizon Brass",
+      "category": "ELECTRO CINEMA",
+      "reference": "Hybrid trailer impacts · Descending sub",
+      "engine": 43,
+      "params": [
+        83,
+        107,
+        0,
+        116
+      ]
+    },
+    {
+      "id": 305,
+      "name": "A Thousand Suns",
+      "category": "ELECTRO CINEMA",
+      "reference": "Hybrid trailer impacts · Expanding tonal blast",
+      "engine": 43,
+      "params": [
+        100,
+        95,
+        1,
+        106
+      ]
+    },
+    {
+      "id": 306,
+      "name": "Cathedral Collapse",
+      "category": "ELECTRO CINEMA",
+      "reference": "Hybrid trailer impacts · Dark modal strike",
+      "engine": 43,
+      "params": [
+        109,
+        112,
+        2,
+        118
+      ]
+    },
+    {
+      "id": 307,
+      "name": "Zero Point",
+      "category": "ELECTRO CINEMA",
+      "reference": "Hybrid trailer impacts · Short low impact",
+      "engine": 43,
+      "params": [
+        61,
+        103,
+        0,
+        120
+      ]
+    },
+    {
+      "id": 308,
+      "name": "The Last Machine",
+      "category": "ELECTRO CINEMA",
+      "reference": "Hybrid trailer impacts · Industrial pitch fall",
+      "engine": 43,
+      "params": [
+        73,
+        92,
+        1,
+        109
+      ]
+    },
+    {
+      "id": 310,
+      "name": "The Clock Outside Time",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Intersecting accents",
+      "engine": 44,
+      "params": [
+        94,
+        99,
+        0,
+        109
+      ]
+    },
+    {
+      "id": 311,
+      "name": "Dark Signal Pursuit",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Syncopated bass",
+      "engine": 44,
+      "params": [
+        111,
+        87,
+        1,
+        99
+      ]
+    },
+    {
+      "id": 312,
+      "name": "The Mechanical Rite",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Odd-meter accents",
+      "engine": 44,
+      "params": [
+        120,
+        104,
+        2,
+        111
+      ]
+    },
+    {
+      "id": 313,
+      "name": "No Exit Protocol",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Gated counterpulse",
+      "engine": 44,
+      "params": [
+        72,
+        95,
+        0,
+        113
+      ]
+    },
+    {
+      "id": 314,
+      "name": "Beneath the Signal",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Sparse sub pulse",
+      "engine": 44,
+      "params": [
+        84,
+        84,
+        1,
+        102
+      ]
+    },
+    {
+      "id": 315,
+      "name": "A City of Broken Clocks",
+      "category": "ELECTRO CINEMA",
+      "reference": "Polyrhythmic scoring · Asynchronous pulse",
+      "engine": 44,
+      "params": [
+        126,
+        105,
+        2,
+        96
+      ]
+    },
+    {
+      "id": 316,
+      "name": "The Ocean Between Stars",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Wide windowed grains",
+      "engine": 45,
+      "params": [
+        77,
+        124,
+        75,
+        127
+      ]
+    },
+    {
+      "id": 317,
+      "name": "Ashes in Slow Motion",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Reverse particles",
+      "engine": 45,
+      "params": [
+        94,
+        112,
+        52,
+        117
+      ]
+    },
+    {
+      "id": 318,
+      "name": "Memory of the Infinite",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Octave shimmer",
+      "engine": 45,
+      "params": [
+        103,
+        127,
+        85,
+        127
+      ]
+    },
+    {
+      "id": 319,
+      "name": "Radioactive Snow",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Short irregular fragments",
+      "engine": 45,
+      "params": [
+        55,
+        120,
+        87,
+        127
+      ]
+    },
+    {
+      "id": 320,
+      "name": "The Dream of an Empty Machine",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Dark low particles",
+      "engine": 45,
+      "params": [
+        67,
+        109,
+        60,
+        120
+      ]
+    },
+    {
+      "id": 321,
+      "name": "All Things Disappear",
+      "category": "ELECTRO CINEMA",
+      "reference": "Particle fields · Slow spectral drift",
+      "engine": 45,
+      "params": [
+        109,
+        127,
+        41,
+        114
+      ]
+    },
+    {
+      "id": 322,
+      "name": "The Geometry of Silence",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        65,
+        112,
+        71,
+        122
+      ]
+    },
+    {
+      "id": 323,
+      "name": "Chromatic Gravity",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        106,
+        91,
+        21,
+        106
+      ]
+    },
+    {
+      "id": 324,
+      "name": "The Glass Ocean",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        91,
+        123,
+        86,
+        127
+      ]
+    },
+    {
+      "id": 325,
+      "name": "Synthetic Aurora",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        117,
+        110,
+        56,
+        120
+      ]
+    },
+    {
+      "id": 326,
+      "name": "Beyond the Last Star",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        49,
+        121,
+        90,
+        127
+      ]
+    },
+    {
+      "id": 327,
+      "name": "Infinite Parallel",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Vector harmonics",
+      "engine": 50,
+      "params": [
+        81,
+        104,
+        39,
+        115
+      ]
+    },
+    {
+      "id": 328,
+      "name": "Black Resonance",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Cross-modulated resonators",
+      "engine": 51,
+      "params": [
+        77,
+        112,
+        30,
+        119
+      ]
+    },
+    {
+      "id": 330,
+      "name": "Hyperion Substructure",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Cross-modulated resonators",
+      "engine": 51,
+      "params": [
+        45,
+        79,
+        3,
+        95
+      ]
+    },
+    {
+      "id": 331,
+      "name": "Glass Meridian",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Cross-modulated resonators",
+      "engine": 51,
+      "params": [
+        119,
+        97,
+        5,
+        111
+      ]
+    },
+    {
+      "id": 332,
+      "name": "A Machine Made of Rain",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Cross-modulated resonators",
+      "engine": 51,
+      "params": [
+        67,
+        118,
+        65,
+        125
+      ]
+    },
+    {
+      "id": 334,
+      "name": "The Last Memory of Light",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        83,
+        119,
+        43,
+        122
+      ]
+    },
+    {
+      "id": 335,
+      "name": "Distant Signals",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        58,
+        125,
+        72,
+        127
+      ]
+    },
+    {
+      "id": 336,
+      "name": "Dark Cinema Sequence",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        110,
+        85,
+        1,
+        86
+      ]
+    },
+    {
+      "id": 337,
+      "name": "The Fractured Clock",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        120,
+        100,
+        5,
+        110
+      ]
+    },
+    {
+      "id": 338,
+      "name": "Celestial Mechanism",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        96,
+        116,
+        38,
+        124
+      ]
+    },
+    {
+      "id": 339,
+      "name": "Nocturne Beyond Time",
+      "category": "ELECTRO CINEMA",
+      "reference": "Finale · Spectral pulses",
+      "engine": 52,
+      "params": [
+        70,
+        122,
+        65,
+        127
+      ]
+    },
+    {
+      "id": 340,
+      "name": "Yamaha TX81Z · FM Piano",
+      "category": "RECORDED",
+      "reference": "VCSL · original hardware FM piano recording",
+      "engine": 19,
+      "params": [
+        120,
+        25,
+        0,
+        70
+      ]
+    },
+    {
+      "id": 341,
+      "name": "Otto Rubner 1958 · Arco",
+      "category": "RECORDED",
+      "reference": "D. Smolken · recorded double bass, bowed",
+      "engine": 19,
+      "params": [
+        120,
+        26,
+        0,
+        75
+      ]
+    },
+    {
+      "id": 342,
+      "name": "Otto Rubner 1958 · Pizzicato",
+      "category": "RECORDED",
+      "reference": "D. Smolken · recorded double bass, plucked",
+      "engine": 19,
+      "params": [
+        120,
+        23,
+        0,
+        68
+      ]
+    }
+  ],
+  "kits": [
+    {
+      "name": "Analog 808 · Synth",
+      "pattern": [
+        286331153,
+        269488144,
+        286331153,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Club 909 · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "SP 1200 · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Rytm Analog · Synth",
+      "pattern": [
+        286331153,
+        269488144,
+        1431655765,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Studio Acoustic · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Modular Lab · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Digital 8-bit · Synth",
+      "pattern": [
+        286331153,
+        269488144,
+        286331153,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "DMX Electro · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Linn Studio · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "MPC Heritage · Synth",
+      "pattern": [
+        286331153,
+        269488144,
+        1431655765,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Machinedrum · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "CR-78 Vintage · Synth",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "LinnDrum LM-2 · Recorded",
+      "pattern": [
+        286331153,
+        269488144,
+        286331153,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Roland CR-78 · Recorded",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Roland TR-505 · Recorded",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Maestro MRK-2 · Recorded",
+      "pattern": [
+        286331153,
+        269488144,
+        1431655765,
+        1077952576,
+        268439552,
+        2147483776,
+        0,
+        8388736
+      ]
+    },
+    {
+      "name": "Pearl Master Studio · Recorded",
+      "pattern": [
+        269549841,
+        269488144,
+        286331153,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Roland TR-909 Detroit · Recorded",
+      "pattern": [
+        269549841,
+        269488144,
+        1431655765,
+        1077952576,
+        0,
+        2147483776,
+        0,
+        8388736
+      ]
+    }
+  ]
+}
